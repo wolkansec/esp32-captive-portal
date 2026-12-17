@@ -39,9 +39,11 @@ ESP32 tabanlı mikrodenetleyiciler üzerinde Wi-Fi Access Point (AP), DNS yönle
 
 ## Ekran Görüntüleri ve Çalışma Kanıtları
 ### 1. ESP32 Çalışırken Görünüm
+
 <p align="center">
   <img src="images/esp32.png" alt="ESP32 Çalışırken" width="300" />
 </p>
+
 ### 2. Serial Monitor Çıktısı (115200 Baud)
 ![Serial Monitor Çıktısı](images/serial-monitor.png)
 
