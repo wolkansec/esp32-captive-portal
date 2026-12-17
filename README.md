@@ -53,7 +53,7 @@ ESP32 tabanlı mikrodenetleyiciler üzerinde Wi-Fi Access Point (AP), DNS yönle
 
 ---
 
-## Bilinen Davranışlar ve Test Notları
+## Test Notları
 
 * İşletim sistemlerinin (özellikle iOS, Android ve Windows) Captive Network Assistant / ağ doğrulama mekanizmaları, internet erişimi olmayan veya yalnızca HTTP (80. port) üzerinden yanıt veren test ortamlarında her cihazda/sürümde otomatik pencereyi garanti etmeyebilir.
 * Test sırasında cihazda daha önce kaydedilmiş aynı SSID varsa **Ağı Unut** yapıp yeniden bağlanmak ve tarayıcıdan `http://192.168.4.1` adresini kontrol etmek yardımcı olur.
