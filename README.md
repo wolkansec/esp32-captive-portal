@@ -42,7 +42,7 @@ ESP32 tabanlı mikrodenetleyiciler üzerinde Wi-Fi Access Point (AP), DNS yönle
 ![ESP32 Çalışırken](images/esp32.HEIC)
 
 ### 2. Serial Monitor Çıktısı (115200 Baud)
-![Serial Monitor Çıktısı](images/serial_monitor.png)
+![Serial Monitor Çıktısı](images/serial-monitor.png)
 
 ---
 
