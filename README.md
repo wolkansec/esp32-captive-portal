@@ -1,5 +1,4 @@
-# ESP32 Captive Portal (Sahte Wi-Fi / Evil Portal Deneme Projesi)
-
+# ESP32 Captive Portal
 ESP32 tabanlı mikrodenetleyiciler üzerinde Wi-Fi Access Point (AP), DNS yönlendirme ve HTTP Captive Portal veri akışını yakalamak amacıyla geliştirilmiş, harici kütüphane gerektirmeyen bir Arduino/ESP32 projesidir.
 
 ---
